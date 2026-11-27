@@ -1,0 +1,25 @@
+*{
+    padding: 0%;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+    height: 400px;
+    background: #fff;
+    width: 100%;
+}
+
+.nav-subcontainer{
+    height: inherit;
+    width: 80%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.elements{
+    color: #1d1d1d;
+    font-size: 12px;
+}

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Swiper demo</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1"
+    />
+
+    <style>
+      html,
+      body {
+        position: relative;
+        height: 100%;
+      }
+
+      body {
+        background: #000;
+        font-family:
+          Helvetica Neue,
+          Helvetica,
+          Arial,
+          sans-serif;
+        font-size: 14px;
+        color: #fff;
+        margin: 0;
+        padding: 0;
+      }
+
+      swiper-container {
+        width: 100%;
+        height: 100%;
+      }
+
+      swiper-slide {
+        text-align: center;
+        font-size: 18px;
+        background: #444;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      swiper-slide img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+
+  <body>
+    <swiper-container
+      class="mySwiper"
+      pagination="true"
+      pagination-type="progressbar"
+      navigation="true"
+    >
+      <swiper-slide><img height="90" width="100" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSychKm9Nb3e2afXYJm_Uyh5xAo1ef10DVlrrq__Ca_3g&s=10" alt=""></swiper-slide>
+      <swiper-slide><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRedtiwjW0VfI2_oCBdjf3n-DRCrjZmcA0zEUaeEngTQ&s=10" alt=""></swiper-slide>
+      <swiper-slide><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHp3q6QiBDLQzX6LyGHzwAUwJR2INl_fIk0Oa32gd1yw&s=10" alt=""></swiper-slide>
+      <swiper-slide><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDHi5vBUTaiTbOO74S61I3bgtlENUaOdZUuWlA4C7ORQ&s=10" alt=""></swiper-slide>
+      <swiper-slide><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVJmkPiefIKqJUTcJf_7hp-LQjBl6tE__LoDnM7HZekg&s=10" alt=""></swiper-slide>
+      <swiper-slide>Slide 6</swiper-slide>
+      <swiper-slide>Slide 7</swiper-slide>
+      <swiper-slide>Slide 8</swiper-slide>
+      <swiper-slide>Slide 9</swiper-slide>
+    </swiper-container>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-element-bundle.min.js"></script>
+  </body>
+</html>

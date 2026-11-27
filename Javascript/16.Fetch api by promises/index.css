@@ -1,0 +1,31 @@
+section {
+    display: flex;
+    flex-wrap: wrap;          /* let cards wrap onto new rows */
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    width: 220px;             /* fixed width, height grows with content */
+    border: 2px solid black;
+    box-sizing: border-box;
+    padding: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+}
+
+.title {
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.price {
+    color: crimson;
+}

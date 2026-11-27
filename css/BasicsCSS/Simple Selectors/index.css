@@ -1,0 +1,27 @@
+/* Element selector */
+h1{
+    color: grey;
+}
+
+/* Id selector */
+
+#h41{
+    background-color: burlywood;
+}
+
+/* class selector */
+
+.pc1{
+    text-align: center;
+    color: blue;
+}
+
+/* universal selector */
+*{
+    background-color: darkgoldenrod;
+}
+
+/* Grouping Selector */
+#h41,.pcl,section{
+    font-weight: 900;
+}

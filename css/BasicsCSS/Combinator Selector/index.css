@@ -1,0 +1,21 @@
+section p{
+    background-color:blueviolet;
+}
+
+ section>p {
+
+    color: black;
+} */
+
+section+p{
+    background-color: aqua;
+} 
+
+section~p{
+    color: chartreuse;
+} 
+
+
+section~h2{
+    color: green;
+}

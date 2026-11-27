@@ -1,0 +1,29 @@
+div{
+    text-align: center;
+    background-color: black;
+    color: white;
+    font-size: 30px;
+    display: none;
+}
+
+@media screen and (max-width:375px) {
+    #Mobile{
+        display: block;
+    }    
+}
+
+@media (min-width:376px) and (max-width:700px){
+    #Tab{
+        display: block;
+    }
+}
+@media (min-width:701px) and (max-width:1000px){
+    #Laptop{
+        display: block;
+    }
+}
+@media (min-width:1001px) and (max-width:1300px){
+    #FullScreen{
+        display: block;
+    }
+}

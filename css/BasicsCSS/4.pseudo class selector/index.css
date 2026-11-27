@@ -1,0 +1,25 @@
+/*Normal button*/
+button {
+    background-color: lightgray;
+    color: black;
+    padding: 15px 30px;
+    border: none;
+    font-size: 18px;
+}
+
+/* When mouse is placed on button */
+button:hover {
+    background-color: blue;
+    color: white;
+}
+
+/* While button is being clicked */
+button:active {
+    background-color: red;
+}
+
+/* When input box is selected */
+input:focus {
+    background-color: yellow;
+    border: 3px solid red;
+} 

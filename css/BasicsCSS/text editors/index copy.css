@@ -1,0 +1,21 @@
+:is(h1,h2){
+    font-size: 30px;
+}
+
+:where(h1,h2){
+    background-color: chartreuse;
+}
+
+.card:has(p){
+    height: 1000px;
+    width: 1000px;
+    border: 1px solid black;
+}
+
+button:not(:disabled){
+    background-color: orange;
+}
+
+button:disabled{
+    background: teal;
+}

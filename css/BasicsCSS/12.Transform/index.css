@@ -1,0 +1,24 @@
+div{
+    background: black;
+    height: 300px;
+    width: 300px;
+    
+}
+
+/* div:hover{
+    transform: rotate(360deg);
+    transition-duration: 3s;
+    transition-delay: 4s; */
+/* } */
+
+/* div:hover{
+    transform: scale(1.5);
+} */
+
+/* div:hover{
+    transform: skew(450deg);
+} */
+
+div:hover{
+    transform: translate(30px,40px);
+}
